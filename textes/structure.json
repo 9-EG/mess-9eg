@@ -40,7 +40,32 @@
         ],
         "P:2.2": [
           "avant-propos-paragraphe-2-2",
-          "avant-propos-p-2-2"
+          "avant-propos-p-2-2",
+          "r6-article-11",
+          "r6-section-heading-11",
+          "r4-section-16",
+          "r6-article-19",
+          "r6-section-heading-19",
+          "r4-paragraphe-16-1",
+          "r6-p-19-1",
+          "r4-section-17",
+          "r6-article-20",
+          "r6-section-heading-20",
+          "r4-paragraphe-17-1",
+          "r6-p-20-1",
+          "r4-section-18",
+          "r6-article-21",
+          "r6-section-heading-21",
+          "r4-paragraphe-18-1",
+          "r6-p-21-1",
+          "r4-section-22",
+          "r6-article-25",
+          "r6-section-heading-25",
+          "r4-paragraphe-22-1",
+          "r6-p-25-1",
+          "r4-paragraphe-22-2",
+          "r6-p-25-2",
+          "r6-p-11-1"
         ],
         "H:3": [
           "avant-propos-section-3",
@@ -343,7 +368,17 @@
         ],
         "P:7.9": [
           "statuts-paragraphe-7-9",
-          "statuts-p-7-9"
+          "statuts-p-7-9",
+          "r6-article-17",
+          "r6-section-heading-17",
+          "r6-p-17-1",
+          "r5-article-32",
+          "r5-section-16",
+          "r5-section-heading-16",
+          "r5-p-32-1",
+          "r5-paragraphe-16-1",
+          "r4-paragraphe-15-1",
+          "r6-p-18-1"
         ],
         "P:7.10": [
           "statuts-paragraphe-7-10",
@@ -954,42 +989,11 @@
         ],
         "H:7": [
           "r4-section-7",
-          "r6-article-11",
-          "r6-section-heading-11",
-          "r4-section-16",
-          "r6-article-19",
-          "r6-section-heading-19",
-          "r4-paragraphe-16-1",
-          "r6-p-19-1",
-          "r4-section-17",
-          "r6-article-20",
-          "r6-section-heading-20",
-          "r4-paragraphe-17-1",
-          "r6-p-20-1",
-          "r4-section-18",
-          "r6-article-21",
-          "r6-section-heading-21",
-          "r4-paragraphe-18-1",
-          "r6-p-21-1",
-          "r4-section-22",
-          "r6-article-25",
-          "r6-section-heading-25",
-          "r4-paragraphe-22-1",
-          "r6-p-25-1",
-          "r4-paragraphe-22-2",
-          "r6-p-25-2"
-        ],
-        "P:7.1": [
-          "r4-paragraphe-7-1",
-          "r6-p-11-1"
-        ],
-        "H:8": [
-          "r4-section-8",
           "r6-article-12",
           "r6-section-heading-12"
         ],
-        "P:8.1": [
-          "r4-paragraphe-8-1",
+        "P:7.1": [
+          "r4-paragraphe-7-1",
           "r6-p-12-1",
           "r4-paragraphe-9-2",
           "r6-p-12-2",
@@ -1002,79 +1006,63 @@
           "r4-paragraphe-9-6",
           "r6-p-12-6"
         ],
-        "H:11": [
+        "H:8": [
+          "r4-section-8",
           "r4-section-11",
           "r4-section-19",
           "r6-article-22",
           "r6-section-heading-22"
         ],
-        "P:11.1": [
+        "P:8.1": [
+          "r4-paragraphe-8-1",
           "r4-paragraphe-11-1",
           "r4-paragraphe-19-1",
           "r6-p-22-1"
         ],
-        "P:11.2": [
+        "P:8.2": [
+          "r4-paragraphe-8-2",
           "r4-paragraphe-11-2",
           "r4-paragraphe-12-2",
           "r4-paragraphe-19-2",
           "r6-p-22-2"
         ],
-        "P:11.3": [
+        "P:8.3": [
+          "r4-paragraphe-8-3",
           "r4-paragraphe-11-3",
           "r4-paragraphe-12-3",
           "r4-paragraphe-19-3",
           "r6-p-22-3"
         ],
-        "H:12": [
+        "H:9": [
+          "r4-section-9",
           "r4-section-12",
           "r4-section-20",
           "r6-article-23",
           "r6-section-heading-23"
         ],
-        "P:12.1": [
+        "P:9.1": [
+          "r4-paragraphe-9-1",
           "r4-paragraphe-12-1",
           "r4-paragraphe-20-1",
           "r6-p-23-1"
         ],
-        "H:13": [
+        "H:10": [
+          "r4-section-10",
           "r4-section-13",
           "r4-section-14",
           "r4-section-21",
           "r6-article-24",
           "r6-section-heading-24"
         ],
-        "P:13.1": [
+        "P:10.1": [
+          "r4-paragraphe-10-1",
           "r4-paragraphe-13-1",
           "r4-paragraphe-14-1",
           "r4-paragraphe-21-1",
           "r6-p-24-1"
         ],
-        "H:9": [
-          "r4-section-9",
-          "r4-section-15",
-          "r6-article-18",
-          "r6-section-heading-18"
-        ],
-        "P:9.1": [
-          "r4-paragraphe-9-1",
-          "r4-paragraphe-14-2",
-          "r6-p-17-2"
-        ],
-        "H:10": [
-          "r4-section-10",
-          "r6-article-17",
-          "r6-section-heading-17"
-        ],
-        "P:10.1": [
-          "r4-paragraphe-10-1",
-          "r6-p-17-1",
-          "r5-article-32",
-          "r5-section-16",
-          "r5-section-heading-16",
-          "r5-p-32-1",
-          "r5-paragraphe-16-1",
-          "r4-paragraphe-15-1",
-          "r6-p-18-1"
+        "P:7.2": [
+          "r4-paragraphe-7-2"
         ]
       },
       "tail_anchors": [],
@@ -1288,7 +1276,12 @@
         "P:1.1": [
           "annexe-e-paragraphe-1-1",
           "annexe-f-fonction-p-1-1",
-          "annexe-e-fonction-p-1-2"
+          "annexe-e-fonction-p-1-2",
+          "r4-section-15",
+          "r6-article-18",
+          "r6-section-heading-18",
+          "r4-paragraphe-14-2",
+          "r6-p-17-2"
         ],
         "P:1.2": [
           "annexe-e-paragraphe-1-2",

@@ -12,7 +12,7 @@
 
 2.1. Les présents textes s’appliquent aux membres du Mess et, pour les dispositions qui les concernent, au personnel, aux invités et aux autres utilisateurs des locaux.
 
-2.2. Le fonds d’unité relève d’une constitution distincte. Les présents statuts et règlements ne régissent pas son administration.
+2.2. Le Mess et le fonds d’unité sont distincts et régis par leurs propres statuts et règlements. Toute opération entre eux respecte les politiques des BNP, la propriété et la destination des biens ainsi que les approbations requises.
 
 ### 3. Diffusion
 
