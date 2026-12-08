@@ -7,7 +7,7 @@ Les documents source sont réunis dans [textes/](textes/README.md). Pour les mod
 | Contenu à modifier | Source |
 | --- | --- |
 | Statuts | [textes/statuts.md](textes/statuts.md) |
-| Règlements | [R1](textes/r1.md), [R2](textes/r2.md), [R3](textes/r3.md), [R4](textes/r4.md) |
+| Règlements | [R1](textes/r1.md), [R2](textes/r2.md), [R3](textes/r3.md), [R4](textes/r4.md), [R5](textes/r5.md) |
 | Fonctions et responsabilités | Annexes A à G dans [textes/](textes/) |
 | Annotations du comparatif | [textes/comparatif.json](textes/comparatif.json) |
 | Titre et version | [textes/presentation.md](textes/presentation.md) |

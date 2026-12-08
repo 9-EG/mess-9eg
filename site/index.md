@@ -7,7 +7,13 @@ document_label: Projet de modification à la constitution
 
 **Statuts et règlements proposés**
 
-Ce projet présente les modifications proposées à la constitution du Mess, soit ses statuts et règlements. Il est soumis à l’adoption de l’assemblée générale et à l’approbation du commandant.
+La révision de la constitution du Mess poursuit trois objectifs :
+
+- **Simplifier l’administration du Mess** en allégeant les statuts et règlements et en clarifiant les responsabilités et les pouvoirs du comité.
+- **Mettre les textes en conformité** avec les politiques applicables aux mess et à l’administration des biens non publics (BNP).
+- **Encadrer les dépenses du Mess**, notamment les cadeaux aux membres, afin qu’elles puissent être effectuées conformément aux règles de financement, d’admissibilité et d’autorisation applicables.
+
+Le projet est soumis à l’adoption de l’assemblée générale et à l’approbation du commandant.
 
 **Ce document de travail ne remplace pas les textes en vigueur.** Les modifications entreront en vigueur après leur adoption et leur approbation, selon les modalités prévues aux statuts.
 

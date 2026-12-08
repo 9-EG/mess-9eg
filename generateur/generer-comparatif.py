@@ -1,4 +1,4 @@
-"""Conserver la constitution initiale et insérer les annotations de la version 0.13."""
+"""Conserver la constitution initiale et insérer les annotations de la version 0.14."""
 from pathlib import Path
 import base64
 import hashlib
@@ -12,12 +12,12 @@ from markdown_inline import pdf_markup
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'textes/archives/constitution.md'
 DATA = ROOT / 'textes/comparatif.json'
-OUT = ROOT / 'exports/comparatif-constitution-0.13'
+OUT = ROOT / 'exports/comparatif-constitution-0.14'
 REF = re.compile(r'\[\[([A-Z0-9]+):(\d+(?:\.\d+)+)\]\]')
-FILES = {'S':'statuts', 'AP':'avant-propos', **{f'R{i}':f'r{i}' for i in range(1,5)},
+FILES = {'S':'statuts', 'AP':'avant-propos', **{f'R{i}':f'r{i}' for i in range(1,6)},
          **{c:f'annexe-{c.lower()}' for c in 'ABCDE'},
          'F':'annexe-f-regisseur', 'G':'annexe-g-serveur'}
-LABELS = {'S':'Statuts', 'AP':'Avant-propos', **{f'R{i}':f'R{i}' for i in range(1,5)},
+LABELS = {'S':'Statuts', 'AP':'Avant-propos', **{f'R{i}':f'R{i}' for i in range(1,6)},
           **{c:f'Annexe {c}' for c in 'ABCDEFG'}}
 
 def digest(content):
@@ -81,7 +81,7 @@ def main():
     intro=(f'# Constitution initiale annotée\n\nComparaison avec le projet de modification version {data["version_comparee"]}.\n\n'
            'Le texte initial, ses titres, ses numéros et ses alinéas sont conservés dans leur ordre d’origine. '
            'Les annotations décrivent les modifications, déplacements et passages non repris, sans en donner les motifs. '
-           'Les renvois désignent la numérotation actuelle : Statuts, R1 à R4 et annexes A à G. '
+           'Les renvois désignent la numérotation actuelle : Statuts, R1 à R5 et annexes A à G. '
            '« Non repris » signifie non reproduit explicitement dans le projet; un renvoi à une politique extérieure '
            'ne constitue pas ici une vérification du contenu de cette politique.\n\n'
            'Source initiale : textes/archives/constitution.md. Les annotations sont distinctes du texte initial; '
@@ -126,11 +126,11 @@ def main():
     stream.append(('break',''))
     stream.append(('original-heading','Dispositions ajoutées ou développées'))
     stream.extend(('note',n) for n in data['ajouts'])
-    write_docx(stream,OUT/'constitution-initiale-annotee-0.13.docx')
-    write_pdf(stream,OUT/'constitution-initiale-annotee-0.13.pdf')
-    web_pdf=ROOT/'site/assets/documents/constitution-initiale-annotee-0.13.pdf'
+    write_docx(stream,OUT/'constitution-initiale-annotee-0.14.docx')
+    write_pdf(stream,OUT/'constitution-initiale-annotee-0.14.pdf')
+    web_pdf=ROOT/'site/assets/documents/constitution-initiale-annotee-0.14.pdf'
     web_pdf.parent.mkdir(parents=True,exist_ok=True)
-    shutil.copyfile(OUT/'constitution-initiale-annotee-0.13.pdf',web_pdf)
+    shutil.copyfile(OUT/'constitution-initiale-annotee-0.14.pdf',web_pdf)
     assert digest(SOURCE.read_bytes())==original_hash
     manifest={'source':str(SOURCE.relative_to(ROOT)),'sha256_source':original_hash,
               'version_comparee':data['version_comparee'],'articles_initiaux':116,
@@ -174,9 +174,9 @@ def write_docx(stream,path):
         if kind in ('original','original-sub') and idx+1<len(stream) and stream[idx+1][0]=='note-title':
             p.paragraph_format.keep_with_next=True
     footer=sec.footer.paragraphs[0]; footer.alignment=2
-    footer.add_run('Comparatif 0.13  |  ')
+    footer.add_run('Comparatif 0.14  |  ')
     fld=OxmlElement('w:fldSimple'); fld.set(qn('w:instr'),'PAGE'); footer._p.append(fld)
-    doc.core_properties.title='Constitution initiale annotée — comparaison avec la version 0.13'
+    doc.core_properties.title='Constitution initiale annotée — comparaison avec la version 0.14'
     doc.core_properties.author='Mess du 9 EG'
     doc.save(path)
     # Check every source paragraph in the Word body remains in the original sequence.
@@ -232,9 +232,9 @@ def write_pdf(stream,path):
         story.append(p)
     def page_footer(canvas,doc):
         canvas.setFont('Source',9); canvas.setFillColor(HexColor('#333333'))
-        canvas.drawRightString(letter[0]-61,28,f'Comparatif 0.13  |  {doc.page}')
+        canvas.drawRightString(letter[0]-61,28,f'Comparatif 0.14  |  {doc.page}')
     doc=SimpleDocTemplate(str(path),pagesize=letter,leftMargin=61,rightMargin=61,topMargin=46,bottomMargin=46,
-        title='Constitution initiale annotée — comparaison avec la version 0.13',author='Mess du 9 EG')
+        title='Constitution initiale annotée — comparaison avec la version 0.14',author='Mess du 9 EG')
     doc.build(story,onFirstPage=page_footer,onLaterPages=page_footer)
 
 if __name__=='__main__': main()

@@ -38,4 +38,8 @@ Réf. M. [Loi sur les infractions en matière de boissons alcooliques](https://w
 
 Réf. N. [ITHQ — Formation Action Service (en ligne)](https://www.ithq.qc.ca/formations-et-certifications/action-service-en-ligne/)
 
+### Guides de référence
+
+Réf. O. [Guide de référence des mess de la Réserve](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/Resources%20for%20Messes/French/Guide-de-ref-des-mess-de-la-Res-de-l-Armee.pdf#page=1)
+
 Les noms complets des sources sont regroupés sur cette page; les textes utilisent les lettres de référence et les numéros des dispositions.

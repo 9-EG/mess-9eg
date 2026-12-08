@@ -3,7 +3,7 @@
 Le maître courant est un **projet à adopter et à approuver**. Une fusion ou une génération ne constitue pas une adoption.
 
 1. Créer une branche `theme/description-courte` depuis la base convenue.
-2. Modifier le fichier concerné dans `textes/` (`statuts.md`, `r1.md` à `r4.md`, annexes, références ou avant-propos); conserver titres et numéros reconnus. Adapter `textes/structure.json` si la structure change.
+2. Modifier le fichier concerné dans `textes/` (`statuts.md`, `r1.md` à `r5.md`, annexes, références ou avant-propos); conserver titres et numéros reconnus. Adapter `textes/structure.json` si la structure change.
 3. Décrire dans la demande de fusion les dispositions touchées, le motif, l’effet et les validations attendues. Actualiser les renvois de `textes/structure.json` et les annotations de `textes/comparatif.json` pour les renumérotations et changements de fond.
 4. Exécuter `generateur/Generer-les-documents.ps1` pour vérifier le recueil unique en Word, PDF et TXT. Générer le comparatif avec `py generateur/generer-comparatif.py`, puis construire le site depuis `site/` avec `bundle exec jekyll build`, puis exécuter `py site/verifier.py` depuis la racine. Garder `exports/` hors de Git.
 5. Relire le diff et les exports : références, renvois, numéros, montants et dates. Actions fournit les copies après une exécution réussie.

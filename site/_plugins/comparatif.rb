@@ -12,18 +12,18 @@ module Mess
 
     FILES = {
       'S' => 'statuts', 'AP' => 'avant-propos',
-      'R1' => 'r1', 'R2' => 'r2', 'R3' => 'r3', 'R4' => 'r4',
+      'R1' => 'r1', 'R2' => 'r2', 'R3' => 'r3', 'R4' => 'r4', 'R5' => 'r5',
       'A' => 'annexe-a', 'B' => 'annexe-b', 'C' => 'annexe-c',
       'D' => 'annexe-d', 'E' => 'annexe-e',
       'F' => 'annexe-f-regisseur', 'G' => 'annexe-g-serveur'
     }.freeze
     LABELS = {
       'S' => 'Statuts', 'AP' => 'Avant-propos',
-      'R1' => 'R1', 'R2' => 'R2', 'R3' => 'R3', 'R4' => 'R4',
+      'R1' => 'R1', 'R2' => 'R2', 'R3' => 'R3', 'R4' => 'R4', 'R5' => 'R5',
       'A' => 'Annexe A', 'B' => 'Annexe B', 'C' => 'Annexe C',
       'D' => 'Annexe D', 'E' => 'Annexe E', 'F' => 'Annexe F', 'G' => 'Annexe G'
     }.freeze
-    PDF = 'assets/documents/constitution-initiale-annotee-0.13.pdf'
+    PDF = 'assets/documents/constitution-initiale-annotee-0.14.pdf'
 
     def annotation(notes, label, baseurl, sources)
       paragraphs = notes.map do |text|
@@ -106,7 +106,7 @@ module Mess
       page = Jekyll::PageWithoutAFile.new(site, site.source, '', 'comparatif.html')
       page.content = body.join("\n")
       page.data.merge!('layout' => 'default', 'title' => 'Comparatif avec la constitution initiale',
-                       'document_label' => 'Comparatif — version 0.13', 'comparison_version' => "Version #{data.fetch('version_comparee')}",
+                       'document_label' => 'Comparatif — version 0.14', 'comparison_version' => "Version #{data.fetch('version_comparee')}",
                        'permalink' => '/comparatif.html')
       site.pages << page
       raise 'PDF du comparatif absent' unless File.file?(File.join(root, 'site', PDF))

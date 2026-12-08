@@ -20,7 +20,7 @@
 
 4.1. Le Mess comprend trois catégories de membres : les membres ordinaires, les membres associés et les membres honoraires.
 
-4.2. Les anciens combattants et les personnes ayant rendu un service exceptionnel ou contribué au bien ou au prestige de l’unité peuvent être proposés dans la catégorie à laquelle ils sont admissibles.
+4.2. Les vétérans et les personnes ayant rendu un service exceptionnel ou contribué au bien ou au prestige de l’unité peuvent être proposés selon leur admissibilité.
 
 4.3. **Membres ordinaires.** Sont membres ordinaires les personnes admissibles selon la [réf. A, chap. 9-1, para. 13](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=268), notamment :
 
@@ -38,7 +38,7 @@
 
 4.4.2. Renouvellement. Le statut des membres associés admis en vertu de la [réf. A, chap. 9-1, para. 14 a) (8)](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=269), fait l’objet d’une révision annuelle, conformément à la [réf. A, chap. 9-1, para. 17, note](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270). Les demandes de renouvellement sont examinées à la première assemblée générale de l’année civile, pour l’année financière suivante.
 
-4.4.3. Affiliation à plusieurs mess. Le statut de membre associé est propre à chaque mess. Une personne peut être membre associé de plusieurs mess, à condition de verser la cotisation exigée par chacun, conformément à la [réf. A, chap. 9-1, para. 16](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270).
+4.4.3. L’affiliation à plusieurs mess est régie par la [réf. A, chap. 9-1, para. 16](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270).
 
 4.4.4. Privilèges et participation aux comités. Les membres associés bénéficient des privilèges du Mess, mais ne peuvent siéger au comité du Mess. Ils peuvent apporter leur concours au comité ou à un sous-comité, sans y assumer de responsabilités, conformément à la [réf. A, chap. 9-1, para. 17](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270).
 
@@ -46,15 +46,15 @@
 
 4.5. **Membres honoraires.** L’affiliation honoraire permet de reconnaître la position d’une personne ou sa contribution au pays ou aux forces armées en lui permettant de fréquenter occasionnellement le Mess. Elle est accordée selon les dispositions de la [réf. A, chap. 9-1, para. 18 à 23](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270).
 
-4.5.1. Militaires en service. Tous les membres de la Force régulière et de la Première réserve canadienne sont membres honoraires du Mess, à l’exception des personnes qui en sont déjà membres ordinaires ou associés, conformément à la [réf. A, chap. 9-1, para. 18](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270).
+4.5.1. Les militaires en service sont membres honoraires selon les conditions de la [réf. A, chap. 9-1, para. 18](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270).
 
-4.5.2. Personnes de marque. Une personne de marque peut être invitée à devenir membre honoraire pour une période maximale d’un an, renouvelable par périodes d’un an. L’affiliation est accordée sur recommandation du comité du Mess, après un vote majoritaire à une assemblée générale et avec l’approbation du cmdt, conformément à la [réf. A, chap. 9-1, para. 19](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270).
+4.5.2. L’affiliation honoraire des personnes de marque est accordée et renouvelée conformément à la [réf. A, chap. 9-1, para. 19](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270).
 
 4.5.3. Membres honoraires à vie. L’affiliation honoraire à vie peut être accordée à un militaire qui prend sa retraite ou qui est déjà à la retraite, conformément à la [réf. A, chap. 9-1, para. 21](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270). Parmi les militaires admissibles, cette reconnaissance bénéficie, à leur retraite, aux anciens cmdts, sergents-majors et lieutenants-colonels honoraires du 9 EG, ainsi qu’aux membres ayant plus de 12 ans de service au 9 EG. Elle peut également reconnaître une contribution majeure à l’unité.
 
 4.5.4. Privilèges, cotisations et fonctions. Les membres honoraires, y compris les membres honoraires à vie, bénéficient des privilèges du Mess, sont exemptés de cotisations et ne peuvent y occuper aucun poste. Ils peuvent toutefois être tenus de payer leur part des frais occasionnés par les réceptions ou divertissements auxquels ils participent, conformément à la [réf. A, chap. 9-1, para. 22](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=270).
 
-4.5.5. Fréquentation régulière. Un membre honoraire, y compris un membre ordinaire d’un autre mess, qui souhaite utiliser fréquemment les installations du Mess doit présenter une demande pour devenir membre associé, conformément à la [réf. A, chap. 9-1, para. 23](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=271).
+4.5.5. La fréquentation régulière par un membre honoraire est régie par la [réf. A, chap. 9-1, para. 23](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=271).
 
 4.6. Révocation. Sous réserve des pouvoirs de l’autorité compétente, le comité du Mess peut révoquer les privilèges d’un membre pour non-paiement, inconduite, non-respect des statuts et règlements du Mess ou tout autre motif valable.
 
@@ -111,13 +111,13 @@ Ces descriptions de fonctions n’élargissent pas les pouvoirs des titulaires e
 
 ### 6. Réunions du comité
 
-6.1. Objet. Les réunions du comité permettent de traiter les affaires courantes, de préparer les dossiers, d’examiner la situation financière et d’assurer le suivi des décisions. Le comité agit dans les limites du budget et des délégations approuvés. Il ne tranche pas les questions réservées à l’assemblée générale.
+6.1. Objet. Les réunions du comité permettent de traiter les affaires courantes, de préparer les dossiers, d’examiner la situation financière et d’assurer le suivi des décisions, selon les pouvoirs prévus au [paragraphe 5.1](#statuts-paragraphe-5-1).
 
 6.2. Fréquence. Les réunions du comité ont lieu au moins une fois par mois, conformément à la [réf. A, chap. 9-4, para. 39](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=296).
 
 6.3. Convocation et participation. Les réunions sont convoquées par le cmdt ou le PCM et sont destinées aux membres du comité. Le cmdt ou le PCM peut également inviter d’autres personnes à y assister à titre consultatif, pour l’ensemble de la réunion ou pour certains points à l’ordre du jour. Ces personnes peuvent présenter des renseignements, formuler des recommandations et répondre aux questions, mais elles n’ont pas droit de vote et ne sont pas comptées dans le quorum.
 
-6.4. Comptes rendus. Les comptes rendus distinguent les décisions du comité, ses recommandations et les suivis. Ils précisent les personnes présentes et leur statut de membre du comité ou de participant à titre consultatif.
+6.4. Comptes rendus. Les comptes rendus distinguent les décisions du comité, ses recommandations et les suivis. Ils précisent les personnes présentes et leur statut de membre du comité ou de participant à titre consultatif. Les comptes rendus sont soumis au cmdt pour approbation.
 
 ### 7. Assemblées générales
 
@@ -125,7 +125,7 @@ Ces descriptions de fonctions n’élargissent pas les pouvoirs des titulaires e
 
 7.2. Fréquence. Une assemblée générale est tenue chaque trimestre, selon un calendrier tenant compte des entraînements.
 
-7.3. Convocation et ordre du jour. La convocation est communiquée à tous les membres et l’ordre du jour approuvé est affiché au moins une semaine avant l’assemblée, tel que prévu à la [réf. A, chap. 9-4, para. 42](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=297).
+7.3. Convocation et ordre du jour. La convocation est communiquée à tous les membres et l’ordre du jour approuvé est affiché au moins une semaine avant l’assemblée, dans le respect du délai minimal prévu à la [réf. A, chap. 9-4, para. 42](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=297).
 
 7.4. Déroulement. Les assemblées suivent la procédure parlementaire décrite à la [réf. A, chap. 9-4, tableau 9-4-4](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=298).
 
@@ -137,7 +137,9 @@ Ces descriptions de fonctions n’élargissent pas les pouvoirs des titulaires e
 
 7.8. Participation du cmdt. Le cmdt peut assister aux assemblées et participer aux discussions. S’il est membre ordinaire du Mess, il peut également voter et présenter des motions.
 
-7.9. Décisions et approbation. Les motions sont adoptées à la majorité des voix exprimées et demeurent soumises à l’approbation du cmdt. Sa signature au procès-verbal confirme l’approbation des motions adoptées, sauf celles qu’il indique expressément comme non approuvées. Les procès-verbaux sont tenus et soumis à l’approbation conformément à la [réf. A, chap. 9-4, para. 29](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=290) et au [réf. A, chap. 9-4, para. 44](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=297).
+7.9. Décisions et approbation. Les motions sont adoptées à la majorité des voix exprimées et demeurent soumises à l’approbation du cmdt. Sa signature au procès-verbal confirme l’approbation des motions adoptées, sauf celles qu’il indique expressément comme non approuvées. Les procès-verbaux sont tenus et soumis à l’approbation conformément à la [réf. A, chap. 9-4, para. 29](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=290) et à la [réf. A, chap. 9-4, para. 44](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=297).
+
+Tout projet de budget soumis à l’assemblée générale est préalablement présenté au cmdt pour examen et commentaires. L’assemblée peut y apporter des modifications avant son adoption. Le budget adopté est ensuite soumis à l’approbation du cmdt.
 
 7.10. Diffusion et accès. Les avis, propositions, décisions et mises à jour sont diffusés sur un canal commun accessible aux membres et par affichage. Un accès équivalent est offert aux personnes sans moyen numérique. Les validations et autorisations requises sont obtenues avant la diffusion, dans le respect des délais de consultation. Le relevé des décisions et le projet de procès-verbal sont accessibles dans les 14 jours suivant l’assemblée, avec leur statut et les approbations attendues. Le procès-verbal adopté remplace ensuite le projet.
 

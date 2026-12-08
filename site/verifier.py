@@ -110,7 +110,7 @@ def main():
     assert {'article-' + str(n) for n in range(1, 117)} <= comparison.ids, 'Articles absents du comparatif'
     assert normalize(' '.join(comparison.original_text)) == normalize(' '.join(pages['constitution.html'].document_text)), 'Le texte initial du comparatif a été altéré'
     annotations = json.loads((ROOT / 'textes/comparatif.json').read_text(encoding='utf-8'))
-    labels = {'S': 'Statuts', 'AP': 'Avant-propos', **{f'R{i}': f'R{i}' for i in range(1, 5)},
+    labels = {'S': 'Statuts', 'AP': 'Avant-propos', **{f'R{i}': f'R{i}' for i in range(1, 6)},
               **{c: f'Annexe {c}' for c in 'ABCDEFG'}}
     groups = [('Annotation — Préliminaires', annotations['preliminaires'])]
     groups += [(f'Annotation — Article {n}', annotations['articles'][str(n)]) for n in range(1, 117)]
@@ -119,7 +119,7 @@ def main():
     annotation_text = [normalize(re.sub(r'\[\[([A-Z0-9]+):(\d+(?:\.\d+)+)\]\]',
                        lambda m: labels[m[1]] + ' ' + m[2], value)) for value in annotation_text]
     assert annotation_text == [normalize(p) for p in comparison.annotation_paragraphs], 'Annotations web différentes du comparatif'
-    pdf = 'assets/documents/constitution-initiale-annotee-0.13.pdf'
+    pdf = 'assets/documents/constitution-initiale-annotee-0.14.pdf'
     assert (output / pdf).read_bytes() == (ROOT / 'site' / pdf).read_bytes(), 'PDF comparatif différent'
     expected = [normalize(gen['clean_label'](b['text']))
                 for b in blocks if re.match(r'^\d+(?:\.\d+)+\. ', b['text'])]

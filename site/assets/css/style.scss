@@ -56,6 +56,11 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px s
 .document-content li { padding: .15rem 0; }
 .document-content ul, .document-content ol { padding-left: 1.65rem; }
 .document-content li > ul, .document-content li > ol { margin: .3rem 0; }
+
+/* Accueil : listes de consultation compactes, sans modifier les textes réglementaires. */
+.document-accueil .document-body ul { margin: .6rem 0 1rem; }
+.document-accueil .document-body li { padding: .12rem 0; }
+.document-accueil .document-body li > p { margin: 0; }
 .document-content a[id] { scroll-margin-top: 1.5rem; }
 .document-content p:target, .document-content [id]:target + h3 { background: var(--soft); }
 .document-content blockquote { margin: 1.5rem 0; padding: .4rem 1.1rem; border-left: 3px solid var(--gold); background: var(--soft); }

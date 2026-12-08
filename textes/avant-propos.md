@@ -10,17 +10,17 @@
 
 ### 2. Application
 
-2.1. Les présents textes s’appliquent aux membres du Mess et, pour les dispositions qui les concernent, au personnel, aux invités et aux autres utilisateurs des locaux. L’admissibilité et les catégories de membres relèvent de la [réf. A, chap. 9-1, para. 13 à 23](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=268); le service des boissons alcooliques relève de la [réf. A, chap. 9-2, para. 1 à 9](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=275).
+2.1. Les présents textes s’appliquent aux membres du Mess et, pour les dispositions qui les concernent, au personnel, aux invités et aux autres utilisateurs des locaux.
 
-2.2. Le fonds d’unité relève d’une constitution distincte. Les présents statuts et règlements ne régissent pas son administration.
+2.2. Le Mess et le fonds d’unité sont distincts et régis par leurs propres statuts et règlements. Toute opération entre eux respecte les politiques des BNP, la propriété et la destination des biens ainsi que les approbations requises.
 
 ### 3. Diffusion
 
-3.1. Un exemplaire à jour est accessible aux membres dans les locaux du Mess ou sur le site autorisé. Chaque nouveau membre doit avoir l’occasion d’en prendre connaissance, conformément à la [réf. A, chap. 9-4, para. 38](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=294). La diffusion et l’accès aux documents respectent les modalités prévues au règlement sur les assemblées et les réunions.
+3.1. Un exemplaire à jour est accessible aux membres dans les locaux du Mess ou sur le site autorisé. Chaque nouveau membre doit avoir l’occasion d’en prendre connaissance, conformément à la [réf. A, chap. 9-4, para. 38](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=294). La diffusion et l’accès aux documents respectent les modalités prévues au [paragraphe 7.10 des statuts](#statuts-paragraphe-7-10).
 
 ### 4. Modifications
 
-4.1. Les propositions de modification sont transmises au président et traitées selon la procédure prévue aux statuts. Après adoption et approbation, la version à jour et sa date d’entrée en vigueur sont communiquées aux membres.
+4.1. Les modifications suivent la procédure prévue à l’[article 8 des statuts](#statuts-section-8).
 
 ### Approbation du cmdt
 
