@@ -10,6 +10,4 @@
 
 1.4. Faire assurer la tenue des livres par une tierce personne; ne pas l’effectuer soi-même.
 
-1.5. Gérer le fonds du PCM avec celui-ci.
-
-1.6. Préparer et transmettre les demandes de paiement et assurer le suivi des pièces justificatives, selon les modalités autorisées par les SBMFC.
+1.5. Préparer et transmettre les demandes de paiement et assurer le suivi des pièces justificatives, selon les modalités autorisées par les SBMFC.

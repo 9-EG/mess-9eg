@@ -2,7 +2,7 @@
 
 #### 1. Responsabilités
 
-1.1. Planifier le programme des activités et préparer le budget de décembre. Coordonner le calendrier avec l’unité et les autres occupants du manège.
+1.1. Planifier le programme et le calendrier des activités en coordination avec l’unité et les autres occupants du manège, et préparer le budget des activités.
 
 1.2. Recevoir les propositions d’activités et les transmettre pour approbation.
 

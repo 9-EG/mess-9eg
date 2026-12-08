@@ -19,7 +19,7 @@ class ReferencesTest(unittest.TestCase):
             r'(?m)^Réf\. ([A-Z])\. \[([^\]]+)\]', sources['textes/references.md']))
 
     def test_catalog_is_contiguous_and_groups_related_sources(self):
-        self.assertEqual(list(self.catalog), list('ABCDEFGHIJKLMN'))
+        self.assertEqual(list(self.catalog), list('ABCDEFGHIJKLMNO'))
         self.assertIn('PSP', self.catalog['A'])
         self.assertIn('volume I —', self.catalog['H'])
         self.assertIn('volume II —', self.catalog['I'])
@@ -56,6 +56,7 @@ class ReferencesTest(unittest.TestCase):
             'L': '/lc/P-9.1',
             'M': '/lc/I-8.1',
             'N': '/action-service-en-ligne/',
+            'O': 'Guide-de-ref-des-mess-de-la-Res-de-l-Armee.pdf',
         }
         for path, text in self.sources.items():
             for label, target in LINK.findall(text):
