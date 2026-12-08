@@ -10,7 +10,7 @@
 
 1.4. Conduire les assemblées conformément à la [réf. A, chap. 9-4, tableau 9-4-4](https://sbmfc.ca/CFMWS/media/images/documents/8.0%20About%20Us/8.4%20Policies%20and%20Publications/PSP-Policy-Manual-FR.pdf#page=298).
 
-1.5. Veiller à la consignation des décisions et des votes selon les [articles 8 et 9 des statuts](#statuts-section-8).
+1.5. Veiller à la consignation des décisions et des votes selon les [articles 6](#statuts-section-6) et [7](#statuts-section-7) des statuts.
 
 1.6. Signer les procès-verbaux et tenir à jour les statuts après les modifications approuvées.
 
@@ -20,7 +20,7 @@
 
 1.9. Veiller à la discipline dans les locaux. En l’absence du PCM et du VPCM, le membre le plus haut gradé présent veille au maintien de l’ordre.
 
-1.10. Faire confirmer les modalités BNP avant tout nouveau financement ou transfert et préparer la proposition chiffrée destinée aux membres.
+1.10. Veiller au respect des modalités de financement et de transfert prévues aux [sections 9](#r4-section-9) et [10](#r4-section-10) du règlement 4.
 
 1.11. Organiser le suivi des suggestions, plaintes, dommages et remboursements. Soumettre à l’assemblée les questions de sa compétence.
 

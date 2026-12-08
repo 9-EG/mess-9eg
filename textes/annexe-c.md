@@ -12,6 +12,6 @@
 
 1.5. Communiquer les avis, décisions, documents et mises à jour aux membres. Tenir les copies dans les locaux et fournir un accès à chaque nouveau membre.
 
-1.6. Tenir les registres, la correspondance, les coordonnées des membres et la liste d’attente des membres associés. Protéger les renseignements personnels et préparer les versions consultables.
+1.6. Tenir les registres, la correspondance et la liste d’attente des membres associés. Assurer la communication administrative avec les membres et la protection de leurs renseignements personnels.
 
-1.7. Classer et archiver les dossiers. Assurer les sauvegardes, les essais de restauration, les accès du suppléant et la relève.
+1.7. Assurer la conservation, l’intégrité et l’accessibilité des dossiers, ainsi que leur transmission lors de la relève.
