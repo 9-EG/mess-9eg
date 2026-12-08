@@ -6,7 +6,7 @@
 2. Choisir **Edit** et modifier le texte Markdown.
 3. Enregistrer le changement dans la branche, puis consulter les contrôles GitHub Actions.
 
-Les statuts sont dans `textes/statuts.md`, les quatre règlements dans `r1.md` à `r4.md` et les fonctions dans les annexes A à G. Le titre et la version se trouvent dans `textes/presentation.md`.
+Les statuts sont dans `textes/statuts.md`, les cinq règlements dans `r1.md` à `r5.md` et les fonctions dans les annexes A à G. Le titre et la version se trouvent dans `textes/presentation.md`.
 
 Le gras s’écrit `**texte important**`. Un lien peut aussi être en gras : `[**référence**](https://exemple.ca)`. Les exports Word et PDF conservent ce gras et les liens; le TXT contient le texte lisible sans les marqueurs `**`.
 
@@ -27,7 +27,7 @@ py -m pip install -r generateur/requirements.txt
 py generateur/generer-comparatif.py
 ```
 
-Le recueil rassemble les statuts, les quatre règlements et les sept annexes. Avec Microsoft Word installé, le PDF peut être exporté depuis le DOCX et la table des matières actualisée. Sinon, ReportLab produit le PDF. Les résultats et leurs empreintes sont consignés dans `exports/`.
+Le recueil rassemble les statuts, les cinq règlements et les sept annexes. Avec Microsoft Word installé, le PDF peut être exporté depuis le DOCX et la table des matières actualisée. Sinon, ReportLab produit le PDF. Les résultats et leurs empreintes sont consignés dans `exports/`.
 
 Sur GitHub, ouvrir **Actions → Documents de travail**, choisir une exécution réussie et télécharger son artefact. Les fichiers générés ne sont pas conservés parmi les sources du dépôt.
 

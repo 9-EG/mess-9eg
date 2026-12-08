@@ -20,8 +20,8 @@
 
 1.9. Veiller à la discipline dans les locaux. En l’absence du PCM et du VPCM, le membre le plus haut gradé présent veille au maintien de l’ordre.
 
-1.10. Veiller au respect des modalités de financement et de transfert prévues au [section 7 du règlement 4](#r4-section-7).
+1.10. Veiller au respect des modalités de financement et de transfert prévues à la [section 1 du règlement 5](#r5-section-1).
 
 1.11. Organiser le suivi des suggestions, plaintes, dommages et remboursements. Soumettre à l’assemblée les questions de sa compétence.
 
-1.12. Veiller à la remise des cadeaux prévus au règlement 4.
+1.12. Veiller à la remise des cadeaux prévus au règlement 5.

@@ -14,10 +14,10 @@ SOURCE = ROOT / 'textes/archives/constitution.md'
 DATA = ROOT / 'textes/comparatif.json'
 OUT = ROOT / 'exports/comparatif-constitution-0.13'
 REF = re.compile(r'\[\[([A-Z0-9]+):(\d+(?:\.\d+)+)\]\]')
-FILES = {'S':'statuts', 'AP':'avant-propos', **{f'R{i}':f'r{i}' for i in range(1,5)},
+FILES = {'S':'statuts', 'AP':'avant-propos', **{f'R{i}':f'r{i}' for i in range(1,6)},
          **{c:f'annexe-{c.lower()}' for c in 'ABCDE'},
          'F':'annexe-f-regisseur', 'G':'annexe-g-serveur'}
-LABELS = {'S':'Statuts', 'AP':'Avant-propos', **{f'R{i}':f'R{i}' for i in range(1,5)},
+LABELS = {'S':'Statuts', 'AP':'Avant-propos', **{f'R{i}':f'R{i}' for i in range(1,6)},
           **{c:f'Annexe {c}' for c in 'ABCDEFG'}}
 
 def digest(content):
@@ -81,7 +81,7 @@ def main():
     intro=(f'# Constitution initiale annotée\n\nComparaison avec le projet de modification version {data["version_comparee"]}.\n\n'
            'Le texte initial, ses titres, ses numéros et ses alinéas sont conservés dans leur ordre d’origine. '
            'Les annotations décrivent les modifications, déplacements et passages non repris, sans en donner les motifs. '
-           'Les renvois désignent la numérotation actuelle : Statuts, R1 à R4 et annexes A à G. '
+           'Les renvois désignent la numérotation actuelle : Statuts, R1 à R5 et annexes A à G. '
            '« Non repris » signifie non reproduit explicitement dans le projet; un renvoi à une politique extérieure '
            'ne constitue pas ici une vérification du contenu de cette politique.\n\n'
            'Source initiale : textes/archives/constitution.md. Les annotations sont distinctes du texte initial; '

@@ -110,7 +110,7 @@ def main():
     assert {'article-' + str(n) for n in range(1, 117)} <= comparison.ids, 'Articles absents du comparatif'
     assert normalize(' '.join(comparison.original_text)) == normalize(' '.join(pages['constitution.html'].document_text)), 'Le texte initial du comparatif a été altéré'
     annotations = json.loads((ROOT / 'textes/comparatif.json').read_text(encoding='utf-8'))
-    labels = {'S': 'Statuts', 'AP': 'Avant-propos', **{f'R{i}': f'R{i}' for i in range(1, 5)},
+    labels = {'S': 'Statuts', 'AP': 'Avant-propos', **{f'R{i}': f'R{i}' for i in range(1, 6)},
               **{c: f'Annexe {c}' for c in 'ABCDEFG'}}
     groups = [('Annotation — Préliminaires', annotations['preliminaires'])]
     groups += [(f'Annotation — Article {n}', annotations['articles'][str(n)]) for n in range(1, 117)]

@@ -53,7 +53,7 @@ class DocumentsTest(unittest.TestCase):
         import re
         regulations = [spec['id'] for spec in self.structure['segments']
                        if re.fullmatch(r'r\d+', spec['id'])]
-        self.assertEqual(regulations, ['r1', 'r2', 'r3', 'r4'])
+        self.assertEqual(regulations, ['r1', 'r2', 'r3', 'r4', 'r5'])
         for spec in self.structure['segments']:
             content = self.sources[spec['source']]
             sections = [int(n) for n in re.findall(r'^#+ (\d+)\. ', content, re.M)]
@@ -81,7 +81,7 @@ class DocumentsTest(unittest.TestCase):
         import json
         import re
         comparison = json.loads((ROOT / 'textes/comparatif.json').read_text(encoding='utf-8'))
-        labels = {'S': 'statuts', 'AP': 'avant-propos', **{f'R{i}': f'r{i}' for i in range(1,5)},
+        labels = {'S': 'statuts', 'AP': 'avant-propos', **{f'R{i}': f'r{i}' for i in range(1,6)},
                   **{letter.upper(): f'annexe-{letter}' for letter in 'abcde'},
                   'F': 'annexe-f-regisseur', 'G': 'annexe-g-serveur'}
         anchors = {anchor for block in self.blocks for anchor in block['ids']}

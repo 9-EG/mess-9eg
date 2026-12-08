@@ -12,14 +12,14 @@ module Mess
 
     FILES = {
       'S' => 'statuts', 'AP' => 'avant-propos',
-      'R1' => 'r1', 'R2' => 'r2', 'R3' => 'r3', 'R4' => 'r4',
+      'R1' => 'r1', 'R2' => 'r2', 'R3' => 'r3', 'R4' => 'r4', 'R5' => 'r5',
       'A' => 'annexe-a', 'B' => 'annexe-b', 'C' => 'annexe-c',
       'D' => 'annexe-d', 'E' => 'annexe-e',
       'F' => 'annexe-f-regisseur', 'G' => 'annexe-g-serveur'
     }.freeze
     LABELS = {
       'S' => 'Statuts', 'AP' => 'Avant-propos',
-      'R1' => 'R1', 'R2' => 'R2', 'R3' => 'R3', 'R4' => 'R4',
+      'R1' => 'R1', 'R2' => 'R2', 'R3' => 'R3', 'R4' => 'R4', 'R5' => 'R5',
       'A' => 'Annexe A', 'B' => 'Annexe B', 'C' => 'Annexe C',
       'D' => 'Annexe D', 'E' => 'Annexe E', 'F' => 'Annexe F', 'G' => 'Annexe G'
     }.freeze
