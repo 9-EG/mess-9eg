@@ -56,7 +56,7 @@
       </div>
     </aside>
     <main class="page-main" id="contenu" tabindex="-1">
-      <article class="document-content{% if page.url == '/comparatif.html' %} document-comparatif{% endif %}" id="document">
+      <article class="document-content{% if page.url == '/comparatif.html' %} document-comparatif{% elsif page.url == '/' %} document-accueil{% endif %}" id="document">
       <header class="document-header">
         <div class="page-meta">
         <span class="eyebrow">{% if page.url == '/constitution.html' %}Constitution initiale{% elsif page.url == '/comparatif.html' %}Comparaison des textes{% else %}Projet de modification à la constitution{% endif %}</span>
